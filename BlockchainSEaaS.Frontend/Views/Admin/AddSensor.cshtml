@@ -1,0 +1,66 @@
+﻿@{
+    ViewData["Title"] = "Add Sensor";
+    Layout = "~/Views/Shared/_Admin.cshtml";
+}
+
+
+<!-- Begin Page Content -->
+<div class="container-fluid">
+
+    <!-- Page Heading -->
+    <h4 class="mb-3" style="color: #2b3463; font-weight: 600">Add Sensor</h4>
+    <p>Add new sensor</p>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            @*  <h6 class="m-0 font-weight-bold text-primary">Requests</h6> *@
+        </div>
+        <div class="card-body">
+           <div class="row">
+                <div class="form-group col-md-6">
+                    <label class="control-label" style="color: #3c4b6c; font-weight: 600">Name</label>
+                    <input type="text" required="required" id="name" class="form-control col-md-12" placeholder="Name" />
+                </div>
+                <div class="form-group  col-md-6">
+                    <label class="control-label" style="color: #3c4b6c; font-weight: 600">Type</label>
+                    <select class="form-control col-md-12" id="sensorType">
+                        <option value="">Select Type</option>
+                        <option value="Temperature">Temperature</option>
+                        <option value="Humidity">Humidity</option>
+                        <option value="Pressure">Pressure</option>
+                    </select>
+                </div>
+               
+           </div>
+           <div class="row">
+                 <div class="form-group col-md-6">
+                    <label class="control-label" style="color: #3c4b6c; font-weight: 600">Location</label>
+                    <input type="text" required="required" id="location" class="form-control col-md-12" placeholder="Location" />
+                </div>
+           </div>
+           <div class="row">
+                <div class="form-group col-md-1">
+                    <a class="btn btn-primary btn-user btn-block" id="btnSubmit" style="background-color:#2563EB; border-color: #2563EB">
+                        Submit
+                    </a>
+                </div>
+           </div>
+        </div>
+    </div>
+</div>
+<div id="divPreloader" class="fadeMe" style="display: none">
+    @* <div class="loader"></div> *@
+    <div id="fountainG">
+        <div id="fountainG_1" class="fountainG"></div>
+        <div id="fountainG_2" class="fountainG"></div>
+        <div id="fountainG_3" class="fountainG"></div>
+        <div id="fountainG_4" class="fountainG"></div>
+        <div id="fountainG_5" class="fountainG"></div>
+        <div id="fountainG_6" class="fountainG"></div>
+        <div id="fountainG_7" class="fountainG"></div>
+        <div id="fountainG_8" class="fountainG"></div>
+    </div>
+</div>
+
+<script src="~/assets/js/jquery-3.5.1.min.js"></script>
+<script src="~/js/add-sensor.js"></script>

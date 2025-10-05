@@ -1,0 +1,73 @@
+﻿@{
+    ViewData["Title"] = "View Users";
+    Layout = "~/Views/Shared/_Admin.cshtml";
+}
+
+
+<!-- Begin Page Content -->
+<div class="container-fluid">
+
+    <!-- Page Heading -->
+    <h4 class="mb-3" style="color: #2b3463; font-weight: 600">View Users</h4>
+    <p>View all users</p>
+
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            @*  <h6 class="m-0 font-weight-bold text-primary">Requests</h6> *@
+        </div>
+        <div class="card-body">
+            <div class="d-sm-flex align-items-center justify-content-between mb-4">
+                <div class="row">
+                    <input type="text" class="form-control col-5 mb-1" id="searchInput" placeholder="Search with name" style="display: inline">
+                    &nbsp;
+                    <a class="btn btn-primary-stem col-3" id="searchBtn">Search</a>  &nbsp;
+                    <a class="btn btn-primary-stem col-3" id="refreshBtn">Refresh</a>
+
+                </div>
+                <a href="#" id="lnkCreateUser" class="d-none d-sm-inline-block btn btn-sm btn-primary-stem shadow-sm">
+                    <i class="fas fa-download fa-sm text-white-50"></i> Download
+                </a>
+            </div>
+            <div class="table-responsive" style="overflow-x: auto">
+                <table class="table table-bordered" id="tbUsers" width="100%" cellspacing="0">
+                    <thead>
+                        <tr style="color: #2b3463">
+                            <th>S/N</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Created On</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                    </tbody>
+                </table>
+                <div id="paginationControls">
+                    <button class="btn-sm btn-primary-stem" id="prevPage">Previous</button>
+                    <span id="currentPage">1</span>
+                    <span>of</span>
+                    <span id="totalRecords">1</span>
+                    <button class="btn-sm btn-primary-stem" id="nextPage">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="divPreloader" class="fadeMe" style="display: none">
+    @* <div class="loader"></div> *@
+    <div id="fountainG">
+        <div id="fountainG_1" class="fountainG"></div>
+        <div id="fountainG_2" class="fountainG"></div>
+        <div id="fountainG_3" class="fountainG"></div>
+        <div id="fountainG_4" class="fountainG"></div>
+        <div id="fountainG_5" class="fountainG"></div>
+        <div id="fountainG_6" class="fountainG"></div>
+        <div id="fountainG_7" class="fountainG"></div>
+        <div id="fountainG_8" class="fountainG"></div>
+    </div>
+</div>
+
+<script src="~/assets/js/jquery-3.5.1.min.js"></script>
+<script src="~/js/view-users.js"></script>

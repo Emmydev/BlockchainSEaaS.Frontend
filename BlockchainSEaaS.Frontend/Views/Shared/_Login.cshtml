@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="icon" type="image/x-icon" href="~/landing/img/favicon1.ico">
+    <link rel="stylesheet" href="~/css/custom.css" />
+</head>
+<body style="background-color: #0F172A">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm mb-3">
+            <div class="container">
+                <h1 class="h4 text-gray-900 mb-4 mt-2" style="color: #ffffff; font-weight: 800">Blockchain SEaaS</h1>
+                @* <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">
+                    <img src="~/landing/img/logo.png" alt="" style="height: 50px; width: 50px;">&nbsp;
+                    <span style="color: #f1f1f1; font-weight: 600; font-size: 25px; font-family: 'Open Sans', sans-serif">Blockchain SEaas</span>
+                </a> *@
+            </div>
+        </nav>
+    </header>
+    <div class="row justify-content-center">
+
+        <div class="col-xl-3 col-lg-3 col-md-3">
+
+            <div class="card o-hidden border-0 shadow-lg my-5" style="border-radius: 7px">
+                <div class="card-body p-0">
+                    @RenderBody()
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
